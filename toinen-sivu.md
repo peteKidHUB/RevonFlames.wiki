@@ -1,3 +1,5 @@
+[Takaisin etusivulle](Home)
+
 * lammas
 * strutsi
 * krokotiili
