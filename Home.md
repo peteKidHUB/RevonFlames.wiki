@@ -6,5 +6,5 @@
 
 ![Mrr](https://openclipart.org/image/300px/svg_to_png/201645/Ninja-bear.png&disposition=attachment)
 
-There are five recognised species, two of which are currently vulnerable, one of which is endangered, and one of which is critically endangered. All species have been negatively affected by historic deforestation but currently the remaining large areas of their forest habitat are well protected in reserves and national parks. At present, the greatest threat to their survival is predation by invasive mammalian predators.
+There are five recognised species, two of which are currently vulnerable, one of which is endangered, and one of which is critically endangered. All species have been negatively affected by historic deforestation but currently the remaining large areas of their forest habitat are well protected in reserves and national parks. At present, the greatest threat to their survival is predation by invasive mammalian predators. [Käväise ihmeessä moikkaamassa kissaa](kolmas sivu)
 
