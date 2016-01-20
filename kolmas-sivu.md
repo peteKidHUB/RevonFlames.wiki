@@ -1,0 +1,1 @@
+![Hello Kitty](https://openclipart.org/image/2400px/svg_to_png/214643/black_cat_black_and_white.png&disposition=attachment)
